@@ -1,4 +1,4 @@
-Based on the Testing of the Application, we can conclude that the Application isn't ready for release.
+Based on the Testing of the Application, we can conclude that the Application **is not ready for release**.
 
 # Test Setup:
 LG G5, Android 7.0.
