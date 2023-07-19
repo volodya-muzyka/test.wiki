@@ -2,6 +2,7 @@ Based on the Testing of the Application, we can conclude that the Application is
 
 # Test Setup:
 LG G5, Android 7.0.
+
 The latest build of the Application.
 
 # Test Cases:
