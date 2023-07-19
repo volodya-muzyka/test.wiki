@@ -34,4 +34,4 @@ Here we test the scenarios related to the Accessibility features of the device f
 1. VoiceOver
 2. Zoomed display
 3. Zoomed fonts
-4. Zooming selected area of display
+4. Zooming selected area of the display
