@@ -5,6 +5,9 @@ LG G5, Android 7.0.
 
 The latest build of the Application.
 
+# Time logged:
+Six hours.
+
 # Test Cases:
 https://github.com/volodya-muzyka/test/wiki/Test-Scenarios-to-test-the-Application
 
