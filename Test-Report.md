@@ -19,3 +19,5 @@ https://github.com/volodya-muzyka/test/wiki/Test-Scenarios-to-test-the-Applicati
 **Five** issues with the **Medium Priority**
 
 **Three** issues with the **Low Priority**
+
+Issues are here: https://github.com/volodya-muzyka/test/issues.
